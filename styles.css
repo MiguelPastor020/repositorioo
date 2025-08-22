@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+    --cor-principal: #6A0DAD;   /* Roxo vibrante */
+    --cor-secundaria: #FFD700;  /* Amarelo ouro */
+    --cor-detalhe: #1ABC9C;     /* Verde suave */
+    --cor-fundo: #FDF6E3;       /* Bege claro */
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif; /* Fonte nova para textos */
+    background-color: var(--cor-fundo);
+    transition: font-size 0.3s ease;
+}
+
+header {
+    background-color: var(--cor-fundo);
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-link {
+    color: var(--cor-principal);
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
+
+.inicio-fundo {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: right;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--cor-principal);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--cor-secundaria);
+    font-family: 'Bebas Neue', sans-serif; /* Fonte nova para títulos */
+}
+
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/flor.png') top right no-repeat,
+                url('img/flor-esquerda.png') bottom left no-repeat;
+    background-size: 180px 180px;
+}
+
+h2 {
+    font-family: 'Bebas Neue', sans-serif; /* Fonte nova para subtítulos */
+    font-size: 2.5em;
+    color: var(--cor-principal);
+}
+
+#galeria {
+    background-color: var(--cor-fundo);
+}
+
+.fundo-galeria {
+    background: url('img/flor-bottom-direita.png') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+#contato {
+    background-color: var(--cor-detalhe);
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+}
+
+.formulario button {
+    background-color: var(--cor-principal);
+    border: none;
+    font-weight: bold;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-control {
+    background-color: #F1EDEF;
+    font-family: 'Poppins', sans-serif;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+
+.apresenta-lista {
+    display: none;
+}
